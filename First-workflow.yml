@@ -1,0 +1,13 @@
+YAML
+
+name : First Workflow
+on : push
+
+jobs :
+ 
+  hello :
+   runs-on : ubuntu-latest
+
+   steps :
+    -name : print messgae 
+     run  : echo "Hello from Github Actions!"
